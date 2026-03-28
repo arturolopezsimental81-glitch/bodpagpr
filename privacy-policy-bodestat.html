@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Política de Privacidad — Bodestat</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=DM+Serif+Display&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #F4F7FB;
+            --fg: #1A1D2E;
+            --muted: #6B7280;
+            --accent: #1D4ED8;
+            --accent-light: #E0EAFF;
+            --border: #D6DEF0;
+            --card-bg: #FFFFFF;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background: var(--bg);
+            color: var(--fg);
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .header {
+            background: var(--accent);
+            color: #fff;
+            padding: 3rem 1.5rem 2.5rem;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-family: 'DM Serif Display', serif;
+            font-size: 2.2rem;
+            font-weight: 400;
+            margin-bottom: 0.4rem;
+        }
+
+        .header p {
+            opacity: 0.85;
+            font-size: 0.95rem;
+        }
+
+        .container {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 2.5rem 1.5rem 4rem;
+        }
+
+        .last-updated {
+            display: inline-block;
+            background: var(--accent-light);
+            color: var(--accent);
+            font-size: 0.82rem;
+            font-weight: 500;
+            padding: 0.35rem 0.9rem;
+            border-radius: 20px;
+            margin-bottom: 2rem;
+        }
+
+        h2 {
+            font-family: 'DM Serif Display', serif;
+            font-size: 1.35rem;
+            font-weight: 400;
+            color: var(--accent);
+            margin-top: 2.2rem;
+            margin-bottom: 0.8rem;
+            padding-bottom: 0.4rem;
+            border-bottom: 1px solid var(--border);
+        }
+
+        p {
+            margin-bottom: 1rem;
+            color: var(--fg);
+            font-size: 0.95rem;
+        }
+
+        ul {
+            margin: 0.5rem 0 1.2rem 1.4rem;
+            font-size: 0.95rem;
+        }
+
+        ul li {
+            margin-bottom: 0.45rem;
+            color: var(--fg);
+        }
+
+        ul li strong {
+            color: var(--accent);
+            font-weight: 600;
+        }
+
+        .info-card {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 1.3rem 1.5rem;
+            margin: 1.2rem 0;
+        }
+
+        .info-card p {
+            margin-bottom: 0.4rem;
+        }
+
+        .contact-section {
+            background: var(--accent-light);
+            border-radius: 10px;
+            padding: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .contact-section h2 {
+            border: none;
+            margin-top: 0;
+            padding-bottom: 0;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 2rem 1.5rem;
+            font-size: 0.82rem;
+            color: var(--muted);
+            border-top: 1px solid var(--border);
+        }
+
+        @media (max-width: 600px) {
+            .header h1 { font-size: 1.7rem; }
+            .container { padding: 1.8rem 1.2rem 3rem; }
+            h2 { font-size: 1.2rem; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="header">
+    <h1>Política de Privacidad</h1>
+    <p>Bodestat — com.pluver.bodestat</p>
+</div>
+
+<div class="container">
+
+    <span class="last-updated">Última actualización: 28 de marzo de 2026</span>
+
+    <p>En Bodestat ("nosotros", "la app"), nos comprometemos a proteger la privacidad de nuestros usuarios. Esta política describe qué información recopilamos, cómo la usamos y las medidas que tomamos para protegerla.</p>
+
+    <h2>1. Información que recopilamos</h2>
+
+    <p>La app recopila los siguientes tipos de datos:</p>
+
+    <ul>
+        <li><strong>Datos de cuenta:</strong> Dirección de correo electrónico e información básica del perfil proporcionada al iniciar sesión con Google.</li>
+        <li><strong>Datos de salud y peso:</strong> Registros de peso corporal y métricas de salud que el usuario ingresa voluntariamente en la app.</li>
+        <li><strong>Cámara:</strong> La app solicita acceso a la cámara del dispositivo para funcionalidades dentro de la aplicación. Las imágenes capturadas se procesan según la funcionalidad utilizada.</li>
+        <li><strong>Ubicación:</strong> La app puede recopilar datos de ubicación del dispositivo para ofrecer funcionalidades basadas en la localización del usuario.</li>
+    </ul>
+
+    <h2>2. Almacenamiento de datos</h2>
+
+    <div class="info-card">
+        <p>Los datos del usuario se almacenan en dos lugares:</p>
+        <ul>
+            <li><strong>Localmente en el dispositivo:</strong> Para acceso rápido y uso sin conexión.</li>
+            <li><strong>En la nube (Supabase):</strong> Para sincronización entre dispositivos y respaldo de la información del usuario. Los datos se transmiten y almacenan de forma cifrada.</li>
+        </ul>
+    </div>
+
+    <h2>3. Uso de la información</h2>
+
+    <p>Usamos la información recopilada para:</p>
+
+    <ul>
+        <li>Proporcionar y mantener las funcionalidades de la app.</li>
+        <li>Autenticar al usuario mediante Google Sign-In.</li>
+        <li>Sincronizar datos entre el dispositivo y la nube.</li>
+        <li>Gestionar suscripciones y compras dentro de la app.</li>
+        <li>Mejorar la experiencia del usuario.</li>
+    </ul>
+
+    <h2>4. Compartición de datos con terceros</h2>
+
+    <p>No vendemos ni compartimos información personal con terceros con fines publicitarios. Los datos pueden ser procesados por los siguientes servicios de terceros, necesarios para el funcionamiento de la app:</p>
+
+    <ul>
+        <li><strong>Google (autenticación):</strong> Para el inicio de sesión con cuenta de Google.</li>
+        <li><strong>Supabase (almacenamiento):</strong> Para el almacenamiento seguro de datos en la nube.</li>
+        <li><strong>RevenueCat (suscripciones):</strong> Para la gestión de suscripciones y compras dentro de la app.</li>
+    </ul>
+
+    <h2>5. Seguridad de los datos</h2>
+
+    <p>Implementamos medidas de seguridad técnicas y organizativas para proteger la información del usuario, incluyendo cifrado en tránsito (HTTPS/TLS) y almacenamiento seguro en servicios de confianza. Sin embargo, ningún método de transmisión o almacenamiento electrónico es 100% seguro.</p>
+
+    <h2>6. Derechos del usuario</h2>
+
+    <p>El usuario tiene derecho a:</p>
+
+    <ul>
+        <li>Acceder a sus datos personales almacenados en la app.</li>
+        <li>Solicitar la corrección de datos inexactos.</li>
+        <li>Solicitar la eliminación de su cuenta y datos asociados.</li>
+        <li>Revocar permisos (cámara, ubicación) en cualquier momento desde la configuración del dispositivo.</li>
+    </ul>
+
+    <h2>7. Retención de datos</h2>
+
+    <p>Conservamos los datos del usuario mientras su cuenta esté activa. Si el usuario elimina su cuenta, sus datos serán eliminados de nuestros servidores en un plazo razonable, salvo que la ley exija lo contrario.</p>
+
+    <h2>8. Menores de edad</h2>
+
+    <p>Bodestat no está dirigida a menores de 13 años. No recopilamos intencionalmente información de niños menores de 13 años. Si descubrimos que hemos recopilado datos de un menor, los eliminaremos de inmediato.</p>
+
+    <h2>9. Cambios a esta política</h2>
+
+    <p>Podemos actualizar esta política de privacidad periódicamente. Notificaremos a los usuarios sobre cambios significativos a través de la app o por correo electrónico. El uso continuado de la app después de los cambios constituye la aceptación de la política actualizada.</p>
+
+    <div class="contact-section">
+        <h2>10. Contacto</h2>
+        <p>Si tienes preguntas o solicitudes relacionadas con esta política de privacidad, puedes contactarnos en:</p>
+        <p><strong>Email:</strong> contacto@bodestat.cloud</p>
+    </div>
+
+</div>
+
+<div class="footer">
+    &copy; 2026 Bodestat (Pluver). Todos los derechos reservados.
+</div>
+
+</body>
+</html>
